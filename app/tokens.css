@@ -1,8 +1,8 @@
 /*
  * The token layer. Values come from the design system's tokens.json,
  * claude.ai/artifact/LYZGzxDUab14DbbTDiJC9w, mirrored at docs/design-system/tokens.json.
- * Palette v3.4 (design system v20, Sep 25 evening): the Night lift, surface-band and surface-hero,
- * and wash-texture, from the 1f build block.
+ * Palette v3.5 (Dec 16): v3.4's Night lift, surface-band, surface-hero, and wash-texture (design system
+ * v20, from the 1f build block), with Night and the night band in plum (5n, 5o).
  * Never invent a value here: change the design system first, then this
  * file. tests/tokens.test.ts checks every text pair and the mirror.
  *
@@ -48,7 +48,9 @@
    * warm one (gold-300 into the page) at the foot, with the page itself between. Text sits on it directly. */
   --tint-dawn: #e9ebed;
   --tint-dusk: #f5e8c5;
-  --night-900: #13213f;
+  /* The night band (5o, David, Dec 16: the navy panels turn plum with Night): Paper's navy at the same
+   * lightness, turned to Night's plum, so on-night keeps its contrast. */
+  --night-900: #2e1835;
   --on-night: #f5eddb;
   --on-night-soft: #c9c1b1;
   --fire: #a8442e;

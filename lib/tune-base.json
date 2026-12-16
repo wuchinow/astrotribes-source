@@ -1,6 +1,6 @@
 {
   "$source": "Written by scripts/tune-base.mjs from app/tokens.css and docs/design-system/tokens.json. Do not edit.",
-  "version": "3.4",
+  "version": "3.5",
   "tokens": [
     {
       "name": "surface-000",
@@ -12,7 +12,7 @@
       "name": "surface-100",
       "paper": "#f6f0e3",
       "night": "#231428",
-      "usage": "Page background: warm paper on Paper, a deep navy night sky on Night (v3.4 lifted it halfway from v3.3's near-black toward the 0d navy). Body text is ink-700."
+      "usage": "Page background: warm paper on Paper, a deep plum night sky on Night (v3.5 turned v3.4's navy to plum at the same lightness). Body text is ink-700."
     },
     {
       "name": "surface-200",
@@ -138,7 +138,7 @@
       "name": "logo",
       "paper": "#4a2150",
       "night": "#f5eddb",
-      "usage": "The logo's tone (Sep 24): deep plum on Paper (11.4:1 on surface-100, 12.2:1 on surface-000); on Night warm paper (ink-900), so the moon and wordmark read lighter than the gold rays (Nov 3, logo round 15). Darker than plum-700 so the mark reads as ink with a plum cast. The logo only; never text or fills."
+      "usage": "The logo's tone: deep plum on Paper (11.4:1 on surface-100, 12.2:1 on surface-000); on Night the moon and wordmark take warm paper (ink-900), lighter than the gold rays (David, Nov 3, logo round 15). Darker than plum-700 so the mark reads as ink with a plum cast. The logo only; never text or fills."
     },
     {
       "name": "ember-500",
@@ -160,21 +160,21 @@
     },
     {
       "name": "night-900",
-      "paper": "#13213f",
+      "paper": "#2e1835",
       "night": "#0f0811",
-      "usage": "Deep night band: the emphasis card (like Grove's dark band), dark lockups, the scrim under sky images. Text on it is on-night. On Night it takes an ink-200 hairline, since it sits close to surface-band."
+      "usage": "Deep night band, a dark plum in both moods (v3.5): the emphasis card (like Grove's dark band), dark lockups, the scrim under sky images. Text on it is on-night. On Night it takes an ink-200 hairline, since it sits close to surface-band."
     },
     {
       "name": "on-night",
       "paper": "#f5eddb",
       "night": "#f5eddb",
-      "usage": "Text on night-900 bands in either mood. 13.7:1 on Paper's band, 16.9:1 on Night's."
+      "usage": "Text on night-900 bands in either mood. 13.9:1 on Paper's band, 16.9:1 on Night's."
     },
     {
       "name": "on-night-soft",
       "paper": "#c9c1b1",
       "night": "#c9c1b1",
-      "usage": "Secondary text on night-900 bands. 8.9:1."
+      "usage": "Secondary text on night-900 bands. 9.0:1 on Paper's band."
     },
     {
       "name": "fire",
