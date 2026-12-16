@@ -5,31 +5,31 @@
     {
       "name": "surface-000",
       "paper": "#fbf8f1",
-      "night": "#1e2b44",
+      "night": "#36233b",
       "usage": "Lightest surface: inputs, modals, popovers, and the frosted panel over art. Text on it is ink-900 or ink-700."
     },
     {
       "name": "surface-100",
       "paper": "#f6f0e3",
-      "night": "#101a2f",
+      "night": "#231428",
       "usage": "Page background: warm paper on Paper, a deep navy night sky on Night (v3.4 lifted it halfway from v3.3's near-black toward the 0d navy). Body text is ink-700."
     },
     {
       "name": "surface-200",
       "paper": "#ece3cf",
-      "night": "#18233a",
+      "night": "#2d1c32",
       "usage": "Cards and pale tinted panels, a step lighter than their section on Night. Text on it is ink-900 or ink-700; ink-500 at 14px and up."
     },
     {
       "name": "surface-band",
       "paper": "#f9f5eb",
-      "night": "#0b1526",
+      "night": "#1c0f20",
       "usage": "Section bands for page rhythm (1f): a step lighter than the page on Paper, a step darker on Night, alternating with the page tone down a long page; the footer sits on it. Text as on surface-100."
     },
     {
       "name": "surface-hero",
       "paper": "#f6f0e3",
-      "night": "#152037",
+      "night": "#2a192f",
       "usage": "The hero ground under the art wash: the page color on Paper, a step lighter on Night so Jane's ink wash shows through at a normal blend (1f). Also the color of the nav fade (.at-hero-top). Text sits on a panel."
     },
     {
@@ -53,7 +53,7 @@
     {
       "name": "ink-200",
       "paper": "#d3c9b8",
-      "night": "#323f5a",
+      "night": "#4a3751",
       "usage": "Hairline rules, card borders, dividers. Never readable text."
     },
     {
@@ -147,9 +147,21 @@
       "usage": "Ember, from the moon's halo. Eyebrow category labels, stamps, live marks, error text. One strong use per screen. 5.3:1 on Paper surface-100."
     },
     {
+      "name": "tint-dawn",
+      "paper": "#e9ebed",
+      "night": "#292344",
+      "usage": ""
+    },
+    {
+      "name": "tint-dusk",
+      "paper": "#f5e8c5",
+      "night": "#3a1d36",
+      "usage": ""
+    },
+    {
       "name": "night-900",
       "paper": "#13213f",
-      "night": "#060b15",
+      "night": "#0f0811",
       "usage": "Deep night band: the emphasis card (like Grove's dark band), dark lockups, the scrim under sky images. Text on it is on-night. On Night it takes an ink-200 hairline, since it sits close to surface-band."
     },
     {
@@ -191,7 +203,7 @@
     {
       "name": "on-element",
       "paper": "#fbf8f1",
-      "night": "#15233f",
+      "night": "#2f1a35",
       "usage": "Text and glyphs on an element fill, at least 5:1."
     }
   ]

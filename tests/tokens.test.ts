@@ -9,7 +9,7 @@ const tokens = readTokens();
 // app/tokens.css is built from the design system's tokens.json v3.4 (design system v20, the 1f Night
 // lift). The mirror at docs/design-system/tokens.json must match it; when a build runs ahead of the
 // artifact, this check skips until the mirror catches up, and the PR says so.
-const BUILT_FROM_VERSION = '3.4';
+const BUILT_FROM_VERSION = '3.5';
 const mirror = JSON.parse(
   readFileSync(path.join(process.cwd(), 'docs/design-system/tokens.json'), 'utf8'),
 ) as {
