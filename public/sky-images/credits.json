@@ -22,19 +22,19 @@
       },
       "median": null,
       "strength": 0.6,
-      "ground": "#060b15",
+      "ground": "#0f0811",
       "files": {
         "720": {
-          "src": "/sky-images/ring-nebula/ring-nebula-720.cca8b856.webp",
+          "src": "/sky-images/ring-nebula/ring-nebula-720.e9a2fbf1.webp",
           "width": 720,
           "height": 720,
-          "bytes": 15666
+          "bytes": 13348
         },
         "1100": {
-          "src": "/sky-images/ring-nebula/ring-nebula-1100.fab56a20.webp",
+          "src": "/sky-images/ring-nebula/ring-nebula-1100.58e724f9.webp",
           "width": 1100,
           "height": 1100,
-          "bytes": 37330
+          "bytes": 28860
         }
       }
     },
@@ -59,13 +59,13 @@
       },
       "median": null,
       "strength": 0.8,
-      "ground": "#060b15",
+      "ground": "#0f0811",
       "files": {
         "720": {
-          "src": "/sky-images/sdo-sun-limb/sdo-sun-limb-720.d91b5fa4.webp",
+          "src": "/sky-images/sdo-sun-limb/sdo-sun-limb-720.75887e5a.webp",
           "width": 720,
           "height": 405,
-          "bytes": 24196
+          "bytes": 21838
         }
       }
     },
@@ -90,13 +90,13 @@
       },
       "median": 3,
       "strength": 0.8,
-      "ground": "#060b15",
+      "ground": "#0f0811",
       "files": {
         "720": {
-          "src": "/sky-images/lroc-moon-limb/lroc-moon-limb-720.0241d742.webp",
+          "src": "/sky-images/lroc-moon-limb/lroc-moon-limb-720.be12f9bd.webp",
           "width": 720,
           "height": 405,
-          "bytes": 21754
+          "bytes": 20680
         }
       }
     },
@@ -121,13 +121,13 @@
       },
       "median": null,
       "strength": 0.8,
-      "ground": "#060b15",
+      "ground": "#0f0811",
       "files": {
         "720": {
-          "src": "/sky-images/earthrise/earthrise-720.ee789d4e.webp",
+          "src": "/sky-images/earthrise/earthrise-720.8fa529b8.webp",
           "width": 720,
           "height": 405,
-          "bytes": 8852
+          "bytes": 8608
         }
       }
     },
@@ -152,19 +152,19 @@
       },
       "median": null,
       "strength": 0.9,
-      "ground": "#060b15",
+      "ground": "#0f0811",
       "files": {
         "720": {
-          "src": "/sky-images/andromeda/andromeda-720.407d86e0.webp",
+          "src": "/sky-images/andromeda/andromeda-720.bfb1bc8a.webp",
           "width": 720,
           "height": 720,
-          "bytes": 63990
+          "bytes": 60686
         },
         "1200": {
-          "src": "/sky-images/andromeda/andromeda-1200.0d0e9c98.webp",
+          "src": "/sky-images/andromeda/andromeda-1200.64e4667c.webp",
           "width": 1200,
           "height": 1200,
-          "bytes": 166850
+          "bytes": 157398
         }
       }
     },
@@ -189,19 +189,19 @@
       },
       "median": null,
       "strength": 0.9,
-      "ground": "#060b15",
+      "ground": "#0f0811",
       "files": {
         "640": {
-          "src": "/sky-images/artemis-crescent-earth/artemis-crescent-earth-640.52aa6816.webp",
+          "src": "/sky-images/artemis-crescent-earth/artemis-crescent-earth-640.d188461f.webp",
           "width": 640,
           "height": 640,
-          "bytes": 5576
+          "bytes": 5354
         },
         "1040": {
-          "src": "/sky-images/artemis-crescent-earth/artemis-crescent-earth-1040.c0f75c56.webp",
+          "src": "/sky-images/artemis-crescent-earth/artemis-crescent-earth-1040.aa802ab1.webp",
           "width": 1040,
           "height": 1040,
-          "bytes": 11212
+          "bytes": 10582
         }
       }
     },
@@ -226,19 +226,19 @@
       },
       "median": 3,
       "strength": 0.9,
-      "ground": "#060b15",
+      "ground": "#0f0811",
       "files": {
         "800": {
-          "src": "/sky-images/spitzer-galactic-center/spitzer-galactic-center-800.9abb7240.webp",
+          "src": "/sky-images/spitzer-galactic-center/spitzer-galactic-center-800.a3425af0.webp",
           "width": 800,
           "height": 320,
-          "bytes": 34048
+          "bytes": 32314
         },
         "1600": {
-          "src": "/sky-images/spitzer-galactic-center/spitzer-galactic-center-1600.e6666a10.webp",
+          "src": "/sky-images/spitzer-galactic-center/spitzer-galactic-center-1600.3b8f0754.webp",
           "width": 1600,
           "height": 640,
-          "bytes": 169394
+          "bytes": 158746
         }
       }
     },
@@ -263,19 +263,19 @@
       },
       "median": null,
       "strength": 0.9,
-      "ground": "#060b15",
+      "ground": "#0f0811",
       "files": {
         "640": {
-          "src": "/sky-images/cassini-jupiter/cassini-jupiter-640.a337e861.webp",
+          "src": "/sky-images/cassini-jupiter/cassini-jupiter-640.511c93d6.webp",
           "width": 640,
           "height": 800,
-          "bytes": 14074
+          "bytes": 12404
         },
         "1200": {
-          "src": "/sky-images/cassini-jupiter/cassini-jupiter-1200.7973c267.webp",
+          "src": "/sky-images/cassini-jupiter/cassini-jupiter-1200.bfc5a0dc.webp",
           "width": 1200,
           "height": 1500,
-          "bytes": 35480
+          "bytes": 30682
         }
       }
     },
@@ -300,19 +300,19 @@
       },
       "median": null,
       "strength": 0.9,
-      "ground": "#060b15",
+      "ground": "#0f0811",
       "files": {
         "640": {
-          "src": "/sky-images/sdo-sun/sdo-sun-640.e0b4e615.webp",
+          "src": "/sky-images/sdo-sun/sdo-sun-640.944a399c.webp",
           "width": 640,
           "height": 640,
-          "bytes": 36368
+          "bytes": 32558
         },
         "1200": {
-          "src": "/sky-images/sdo-sun/sdo-sun-1200.00149f7e.webp",
+          "src": "/sky-images/sdo-sun/sdo-sun-1200.d6dc7f55.webp",
           "width": 1200,
           "height": 1200,
-          "bytes": 94456
+          "bytes": 81574
         }
       }
     },
@@ -337,19 +337,19 @@
       },
       "median": null,
       "strength": 0.9,
-      "ground": "#060b15",
+      "ground": "#0f0811",
       "files": {
         "640": {
-          "src": "/sky-images/lroc-moon/lroc-moon-640.6a1bcc58.webp",
+          "src": "/sky-images/lroc-moon/lroc-moon-640.b92b0c38.webp",
           "width": 640,
           "height": 608,
-          "bytes": 75086
+          "bytes": 74464
         },
         "1040": {
-          "src": "/sky-images/lroc-moon/lroc-moon-1040.1d5f0442.webp",
+          "src": "/sky-images/lroc-moon/lroc-moon-1040.76cf236a.webp",
           "width": 1040,
           "height": 988,
-          "bytes": 196858
+          "bytes": 195506
         }
       }
     },
@@ -374,13 +374,13 @@
       },
       "median": null,
       "strength": 0.9,
-      "ground": "#060b15",
+      "ground": "#0f0811",
       "files": {
         "640": {
-          "src": "/sky-images/messenger-mercury/messenger-mercury-640.71ca4168.webp",
+          "src": "/sky-images/messenger-mercury/messenger-mercury-640.0254d7cd.webp",
           "width": 640,
           "height": 640,
-          "bytes": 47552
+          "bytes": 46356
         }
       }
     },
@@ -405,19 +405,19 @@
       },
       "median": null,
       "strength": 0.9,
-      "ground": "#060b15",
+      "ground": "#0f0811",
       "files": {
         "640": {
-          "src": "/sky-images/mariner-venus/mariner-venus-640.d5004e6b.webp",
+          "src": "/sky-images/mariner-venus/mariner-venus-640.9cce4154.webp",
           "width": 640,
           "height": 640,
-          "bytes": 5808
+          "bytes": 5548
         },
         "1040": {
-          "src": "/sky-images/mariner-venus/mariner-venus-1040.c77ef63f.webp",
+          "src": "/sky-images/mariner-venus/mariner-venus-1040.26667386.webp",
           "width": 1040,
           "height": 1040,
-          "bytes": 11356
+          "bytes": 10942
         }
       }
     },
@@ -442,19 +442,19 @@
       },
       "median": null,
       "strength": 0.9,
-      "ground": "#060b15",
+      "ground": "#0f0811",
       "files": {
         "640": {
-          "src": "/sky-images/viking-mars/viking-mars-640.3c7f2edc.webp",
+          "src": "/sky-images/viking-mars/viking-mars-640.839ce3ba.webp",
           "width": 640,
           "height": 640,
-          "bytes": 39014
+          "bytes": 35090
         },
         "1200": {
-          "src": "/sky-images/viking-mars/viking-mars-1200.44abfd97.webp",
+          "src": "/sky-images/viking-mars/viking-mars-1200.bc3ae914.webp",
           "width": 1200,
           "height": 1200,
-          "bytes": 124218
+          "bytes": 109374
         }
       }
     },
@@ -479,19 +479,19 @@
       },
       "median": null,
       "strength": 0.9,
-      "ground": "#060b15",
+      "ground": "#0f0811",
       "files": {
         "640": {
-          "src": "/sky-images/cassini-saturn/cassini-saturn-640.2203b37a.webp",
+          "src": "/sky-images/cassini-saturn/cassini-saturn-640.9ee8d2ac.webp",
           "width": 640,
           "height": 320,
-          "bytes": 5640
+          "bytes": 5386
         },
         "1200": {
-          "src": "/sky-images/cassini-saturn/cassini-saturn-1200.1d8e1950.webp",
+          "src": "/sky-images/cassini-saturn/cassini-saturn-1200.3d4e9446.webp",
           "width": 1200,
           "height": 600,
-          "bytes": 13752
+          "bytes": 12952
         }
       }
     },
@@ -516,19 +516,19 @@
       },
       "median": null,
       "strength": 0.9,
-      "ground": "#060b15",
+      "ground": "#0f0811",
       "files": {
         "640": {
-          "src": "/sky-images/voyager-uranus/voyager-uranus-640.91605faf.webp",
+          "src": "/sky-images/voyager-uranus/voyager-uranus-640.80967a4a.webp",
           "width": 640,
           "height": 640,
-          "bytes": 4308
+          "bytes": 4436
         },
         "1200": {
-          "src": "/sky-images/voyager-uranus/voyager-uranus-1200.3ecaf33c.webp",
+          "src": "/sky-images/voyager-uranus/voyager-uranus-1200.6154bc8f.webp",
           "width": 1200,
           "height": 1200,
-          "bytes": 10470
+          "bytes": 10674
         }
       }
     },
@@ -553,19 +553,19 @@
       },
       "median": null,
       "strength": 0.9,
-      "ground": "#060b15",
+      "ground": "#0f0811",
       "files": {
         "640": {
-          "src": "/sky-images/voyager-neptune/voyager-neptune-640.2ff4aec1.webp",
+          "src": "/sky-images/voyager-neptune/voyager-neptune-640.207ac183.webp",
           "width": 640,
           "height": 640,
-          "bytes": 7288
+          "bytes": 6466
         },
         "1200": {
-          "src": "/sky-images/voyager-neptune/voyager-neptune-1200.a5b838cb.webp",
+          "src": "/sky-images/voyager-neptune/voyager-neptune-1200.b835ab25.webp",
           "width": 1200,
           "height": 1200,
-          "bytes": 32162
+          "bytes": 23234
         }
       }
     },
@@ -590,19 +590,19 @@
       },
       "median": null,
       "strength": 0.9,
-      "ground": "#060b15",
+      "ground": "#0f0811",
       "files": {
         "640": {
-          "src": "/sky-images/new-horizons-pluto/new-horizons-pluto-640.83f21530.webp",
+          "src": "/sky-images/new-horizons-pluto/new-horizons-pluto-640.084dee49.webp",
           "width": 640,
           "height": 640,
-          "bytes": 39352
+          "bytes": 37530
         },
         "1200": {
-          "src": "/sky-images/new-horizons-pluto/new-horizons-pluto-1200.8fdcfcf7.webp",
+          "src": "/sky-images/new-horizons-pluto/new-horizons-pluto-1200.35c4d0bf.webp",
           "width": 1200,
           "height": 1200,
-          "bytes": 140294
+          "bytes": 134460
         }
       }
     },
@@ -627,19 +627,19 @@
       },
       "median": 3,
       "strength": 0.9,
-      "ground": "#060b15",
+      "ground": "#0f0811",
       "files": {
         "640": {
-          "src": "/sky-images/spitzer-galactic-heart/spitzer-galactic-heart-640.0ea665b3.webp",
+          "src": "/sky-images/spitzer-galactic-heart/spitzer-galactic-heart-640.72976716.webp",
           "width": 640,
           "height": 640,
-          "bytes": 70930
+          "bytes": 67544
         },
         "720": {
-          "src": "/sky-images/spitzer-galactic-heart/spitzer-galactic-heart-720.85228c7d.webp",
+          "src": "/sky-images/spitzer-galactic-heart/spitzer-galactic-heart-720.c0a86052.webp",
           "width": 720,
           "height": 720,
-          "bytes": 92904
+          "bytes": 88070
         }
       }
     },
@@ -664,19 +664,19 @@
       },
       "median": 3,
       "strength": 0.9,
-      "ground": "#060b15",
+      "ground": "#0f0811",
       "files": {
         "640": {
-          "src": "/sky-images/lroc-moon-limb-south/lroc-moon-limb-south-640.a66223ea.webp",
+          "src": "/sky-images/lroc-moon-limb-south/lroc-moon-limb-south-640.7af451be.webp",
           "width": 640,
           "height": 640,
-          "bytes": 54850
+          "bytes": 53984
         },
         "900": {
-          "src": "/sky-images/lroc-moon-limb-south/lroc-moon-limb-south-900.98c09166.webp",
+          "src": "/sky-images/lroc-moon-limb-south/lroc-moon-limb-south-900.70fd6e73.webp",
           "width": 900,
           "height": 900,
-          "bytes": 112288
+          "bytes": 110066
         }
       }
     },
@@ -701,19 +701,19 @@
       },
       "median": null,
       "strength": 0.9,
-      "ground": "#060b15",
+      "ground": "#0f0811",
       "files": {
         "640": {
-          "src": "/sky-images/earthrise-square/earthrise-square-640.9c6262a4.webp",
+          "src": "/sky-images/earthrise-square/earthrise-square-640.0c732524.webp",
           "width": 640,
           "height": 640,
-          "bytes": 11048
+          "bytes": 10630
         },
         "1040": {
-          "src": "/sky-images/earthrise-square/earthrise-square-1040.cec040ad.webp",
+          "src": "/sky-images/earthrise-square/earthrise-square-1040.4af05197.webp",
           "width": 1040,
           "height": 1040,
-          "bytes": 21432
+          "bytes": 20576
         }
       }
     }

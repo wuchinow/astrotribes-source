@@ -61,21 +61,26 @@
 }
 
 /*
- * Night, the optional mood: a deep navy sky with warm paper ink (palette v3.4). Layered, not flat:
- * night-900, then band, page, hero, cards, panels, tints, and hairlines, each a step lighter.
- * Body and caption text (ink-700, ink-500) a step lighter in 1h (David, Sep 25 evening; design system v24).
+ * Night, the optional mood: a deep plum sky with warm paper ink (5n, David, Dec 16: "change the darkmode
+ * colorways from blue to more purple"; Dawa's Dec 6 design notes: "shades of purple, accents of blue and
+ * orange"). The surfaces keep palette v3.4's lightness steps, turned from navy to the logo's plum, so
+ * every text pair holds the contrast it had. Blue stays the accent (cobalt is still the one interactive
+ * color, and the section gradient's dawn tint is a cooler blue violet); ember is the orange.
+ * Layered, not flat: night-900, then band, page, hero, cards, panels, tints, and hairlines, each a step
+ * lighter. Body and caption text (ink-700, ink-500) a step lighter in 1h (David, Sep 25 evening; design
+ * system v24).
  */
 [data-theme="night"] {
   color-scheme: dark;
-  --surface-000: #1e2b44;
-  --surface-100: #101a2f;
-  --surface-200: #18233a;
-  --surface-band: #0b1526;
-  --surface-hero: #152037;
+  --surface-000: #36233b;
+  --surface-100: #231428;
+  --surface-200: #2d1c32;
+  --surface-band: #1c0f20;
+  --surface-hero: #2a192f;
   --ink-900: #f5eddb;
   --ink-700: #ebe3d2;
   --ink-500: #c4bdb0;
-  --ink-200: #323f5a;
+  --ink-200: #4a3751;
   --cobalt-600: #a8c5f2;
   --cobalt-400: #86aae6;
   --cobalt-100: #243a61;
@@ -92,16 +97,16 @@
   --highlight: var(--gold-500);
   --logo: var(--ink-900);
   --ember-500: #f29a5e;
-  --tint-dawn: #192846;
-  --tint-dusk: #2c2243;
-  --night-900: #060b15;
+  --tint-dawn: #292344;
+  --tint-dusk: #3a1d36;
+  --night-900: #0f0811;
   --on-night: #f5eddb;
   --on-night-soft: #c9c1b1;
   --fire: #e07a5f;
   --earth: #a3b56e;
   --air: #93b4dc;
   --water: #7fc0c9;
-  --on-element: #15233f;
+  --on-element: #2f1a35;
   --shadow-rest: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px -10px rgba(0, 0, 0, 0.6);
   --shadow-warm: 0 2px 4px rgba(0, 0, 0, 0.45), 0 18px 44px -16px rgba(0, 0, 0, 0.7);
 }
